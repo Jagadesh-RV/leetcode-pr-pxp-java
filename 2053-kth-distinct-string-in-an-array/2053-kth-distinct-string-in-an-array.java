@@ -1,17 +1,17 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        Map<String, Integer> f=new HashMap<>();
+        HashMap<String, Integer> h=new HashMap<>();
         for(String s:arr){
-            f.put(s,f.getOrDefault(s,0)+1);
+            h.put(s,h.getOrDefault(s,0)+1);
         }
         for(String s:arr){
-            if(f.get(s)==1){
+            if(h.get(s)==1){
                 k--;
                 if(k==0){
                     return s;
                 }
             }
         }
-        return "";
+    return "";
     }
 }
