@@ -4,10 +4,10 @@ class Solution {
             return "Green";
         }if(timer==30){
             return "Orange";
-        }if(timer>30&&timer<=90){
+
+        }if(timer>30 && timer<=90){
             return "Red";
-        }else{
-            return "Invalid";
         }
+        return "Invalid";
     }
 }
